@@ -2,4 +2,4 @@
 1. [声明](https://github.com/ktec-hq/wiki/wiki/%E5%A3%B0%E6%98%8E)
 2. [CW40组装教程](https://github.com/ktec-hq/wiki/wiki/CW40%E7%BB%84%E8%A3%85%E6%95%99%E7%A8%8B)
 3. [ErgoDone组装教程](https://github.com/ktec-hq/wiki/wiki/ErgoDone%E7%BB%84%E8%A3%85%E6%95%99%E7%A8%8B)
-4. 键盘布局刷写教程
+4. [键盘布局刷写教程]
