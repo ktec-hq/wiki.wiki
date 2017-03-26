@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Welcome to the K.T.E.C. Wiki
